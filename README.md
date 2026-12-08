@@ -15,6 +15,8 @@ bigger the rectangle, the more space it takes. Click a folder to open it in plac
 keep clicking until you find what's filling your drive. It's in the spirit of SpaceSniffer,
 made for the Mac.
 
+![Spacious showing a color-coded disk usage treemap for a sample media library](docs/screenshot.png)
+
 ## What it does
 
 - **Starts right away.** Spacious scans your whole drive when it opens, and the map fills
